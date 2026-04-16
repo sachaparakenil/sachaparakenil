@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔨 I'm currently working on — Data-driven projects at McMaster University and sharpening my software development skills<br>🤝 I'm looking to collaborate on — Open source projects, web apps, and anything at the intersection of data and real-world impact<br>🤝 I'm looking for help with — Scaling backend systems and exploring ML/AI integrations<br>💬 Ask me about — Data analysis, engineering, Python, and turning ideas into working projects<br>⚡ Fun fact — I believe the best code is the kind that solves a real problem elegantly — and I'm always chasing that feeling!
+🔨 I'm currently working on — Data-driven projects at McMaster University and sharpening my software development skills<br>🤝 I'm looking to collaborate on — Open source projects, web apps, and anything at the intersection of data and real-world impact<br>🤝 I'm looking for help with — Scaling data stream systems and exploring ML/AI integrations<br>💬 Ask me about — Data analysis, engineering, Python, and turning ideas into working projects<br>⚡ Fun fact — I believe the best code is the kind that solves a real problem elegantly — and I'm always chasing that feeling!
 
 
 ## 🌐 Socials:
